@@ -87,3 +87,7 @@ pre-commit run --all-files # Run quality checks
 - `PORT`: Server port (default: 8080)
 
 **templates.yaml**: Model Armor template configurations with filter types and sensitivity levels.
+
+## Documentation
+
+- [Google Cloud Model Armor Evaluator Guide](https://hi120ki.github.io/docs/ai-security/model-armor-evaluator/) — Architecture walkthrough, Model Armor filter configuration, IAM permissions, and operational considerations.
